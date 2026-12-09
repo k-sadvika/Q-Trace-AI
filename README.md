@@ -142,7 +142,7 @@ Q-TRACE-AI/
 │
 ├── data/
 │   ├── uploads/   # Created locally when needed
-│   ├── test_images/
+│   └── test_images/
 │   
 │
 ├── docs/
