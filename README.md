@@ -117,9 +117,12 @@ The model performs image-to-product relevance assessment. It does not independen
 ## 9. Project Structure
 
 ```text
-Quality-Loop-AI/
+Q-TRACE-AI/
 │
 ├── app/
+│   ├── core/
+│   │   └── __init__.py
+│   │
 │   ├── database/
 │   │   ├── __init__.py
 │   │   └── database.py
@@ -129,6 +132,9 @@ Quality-Loop-AI/
 │   │   ├── complaint_analyzer.py
 │   │   ├── recurrence_detector.py
 │   │   └── image_verifier.py
+│   │
+│   ├── utils/
+│   │   └── __init__.py
 │   │
 │   ├── __init__.py
 │   ├── main.py
@@ -176,7 +182,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-PyTorch should be installed using the compatible CPU configuration already established for this project.
+The project uses CPU-based PyTorch. Install the compatible CPU version of PyTorch before running the application. Refer to the official PyTorch installation instructions for the appropriate command.
 
 ### Step 5: Start the backend
 
